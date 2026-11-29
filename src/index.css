@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    max-width: 100%;
+  }
+}
+
+@layer utilities {
+  .nb-shadow {
+    box-shadow: 4px 4px 0px #111111;
+  }
+  .nb-shadow-lg {
+    box-shadow: 6px 6px 0px #111111;
+  }
+  .nb-shadow-sm {
+    box-shadow: 3px 3px 0px #111111;
+  }
+  .nb-shadow-hover {
+    box-shadow: 6px 6px 0px #111111;
+  }
+  .nb-dots-yellow {
+    background-color: #FFD400;
+    background-image: radial-gradient(#111111 1.25px, transparent 1.25px);
+    background-size: 18px 18px;
+  }
+  .nb-dots-cream {
+    background-color: #FAF5E4;
+    background-image: radial-gradient(#111111 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
